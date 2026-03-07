@@ -19,14 +19,15 @@ Evaluar estructuras de control (if/else, while), validación de entradas con Sca
    cd <carpeta\_del\_repo>
 3. Crea tu rama con la nomenclatura:
    nombres-apellidoPaterno-gradoygrupo
-   Ejemplo: elieldavid-rodriguez-2c
+   Ejemplo: elieldavid-rodriguez-2d
 4. Cambia a tu rama:
-   git checkout -b elieldavid-rodriguez-2c
+   git checkout -b elieldavid-rodriguez-2d
 5. Abre el proyecto en IntelliJ (carpeta del repositorio) y resuelve el examen.
 6. Guarda cambios, realiza commits y sube tu rama:
    git add .
    git commit -m "Recuperación U2: solución"
-   git push -u origin elieldavid-rodriguez-2c
+   git push -u origin elieldavid-rodriguez-2d
+   git push -u origin elieldavid-rodriguez-2d
 
 ## Estructura del proyecto
 
